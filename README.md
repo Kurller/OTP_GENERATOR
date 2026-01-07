@@ -1,16 +1,37 @@
-# React + Vite
+OTP Generator (React)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React component that generates a 6-digit One-Time Password (OTP) with an automatic expiration countdown.
 
-Currently, two official plugins are available:
+🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Generates a random 6-digit OTP
 
-## React Compiler
+Countdown timer with expiration message
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Button disabled while OTP is active
 
-## Expanding the ESLint configuration
+Automatically clears expired OTP
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Safe interval cleanup using useRef and useEffect
+
+🛠️ Built With
+
+React
+
+JavaScript (ES6+)
+
+React Hooks (useState, useEffect, useRef)
+
+▶️ Usage
+
+Import and render the component in your React app:
+
+import { OTPGenerator } from "./OTPGenerator";
+
+🎯 Purpose
+
+Demonstrates React hooks, timer management, and clean UI state handling—ideal for learning and portfolio projects.
+
+🎯 Purpose
+
+Demonstrates React hooks, timer management, and clean UI state handling—ideal for learning and portfolio projects.
